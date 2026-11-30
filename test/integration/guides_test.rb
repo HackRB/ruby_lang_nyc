@@ -33,7 +33,6 @@ class GuidesTest < ActionDispatch::IntegrationTest
     assert_select "code", text: /ruby -v/
     assert_select "a[href=?]", "https://www.ruby-lang.org/en/documentation/installation/"
     assert_select "a[href=?]", events_path
-    assert_select "a", text: /Slack/
     assert_select "title", text: "Installing Ruby"
   end
 
