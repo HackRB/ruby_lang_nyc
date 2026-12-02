@@ -96,6 +96,24 @@
   </div>
 </section>
 
+<section class="guides" id="guides">
+  <div class="guides__inner">
+    <div class="guides__header">
+      <h2 class="guides__title">Guides</h2>
+      <a href="<%= guides_path %>" class="events__all" data-turbo="false">All guides →</a>
+    </div>
+    <div class="guides__grid">
+      <% @guides.each do |guide| %>
+        <article class="guide-card reveal">
+          <h3 class="guide-card__title"><%= guide.title %></h3>
+          <p class="guide-card__desc"><%= guide.description %></p>
+          <a href="<%= guide_path(guide.slug) %>" class="guide-card__link" data-turbo="false">Read the guide →</a>
+        </article>
+      <% end %>
+    </div>
+  </div>
+</section>
+
 <%= render 'footer' %>
 
 <script nonce="<%= request.content_security_policy_nonce %>">

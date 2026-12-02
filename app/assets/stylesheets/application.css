@@ -777,6 +777,9 @@ a { color: inherit; text-decoration: none; }
   padding: 0 2rem;
 }
 .guides__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
   margin-bottom: 3rem;
 }
 .guides__title {
